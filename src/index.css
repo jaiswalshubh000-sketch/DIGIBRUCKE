@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0d2240;
+  --color-accent: #e8a020;
+  --color-light: #f4f8fd;
+  --color-surface: #ffffff;
+  --color-text-main: #1a2535;
+
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "DM Serif Display", ui-serif, Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-text-main);
+  background-color: var(--color-surface);
+}
